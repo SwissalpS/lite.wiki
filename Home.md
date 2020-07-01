@@ -19,5 +19,5 @@ The editor can be customized by making [changes to the user module](https://gith
 There is also customization per project possible, [a good example is described at the console plugin](https://github.com/rxi/console).
 
 ### Plugins
-### Colours
-### User Module
+### Style and Colours
+### [User Module](https://github.com/SwissalpS/lite/wiki/Customizing-With-User-Module)
