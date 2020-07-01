@@ -21,3 +21,13 @@ Additional colour themes can be found in the colours repositories ([official rxi
 ### [User Module](https://github.com/SwissalpS/lite/wiki/Customizing-With-User-Module)
 The editor can be customized by making [changes to the user module](https://github.com/rxi/lite/blob/master/data/user/init.lua).
 There is also customization per project possible, [a good example is described at the console plugin](https://github.com/rxi/console).
+
+- lite use strict globals management. To test if a global is set, without causing an error when it is not set, use rawget.
+This will throw an error if TESTVAR is not set.
+```
+local test = TESTVAR or "default"
+```
+This will work:
+```
+local test = rawget(_G, "TESTVAR") or "default"
+```
