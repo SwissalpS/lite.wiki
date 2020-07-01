@@ -13,11 +13,11 @@ cd lite
 Note that the project does not need to be rebuilt if you are only making changes to the Lua portion of the code.
 
 ## Customization
-Additional functionality can be added through plugins. You can write your own or from the plugins repositories ([official rxi](https://github.com/rxi/lite-plugins), [SwissalpS](https://github.com/SwissalpS/lite-plugins)).
-Additional colour themes can be found in the colours repositories ([official rxi](https://github.com/rxi/lite-colors)).
-The editor can be customized by making [changes to the user module](https://github.com/rxi/lite/blob/master/data/user/init.lua).
-There is also customization per project possible, [a good example is described at the console plugin](https://github.com/rxi/console).
 
 ### [Plugins](https://github.com/SwissalpS/lite/wiki/Customizing-With-Plugins)
+Additional functionality can be added through plugins. You can write your own or from the plugins repositories ([official rxi](https://github.com/rxi/lite-plugins), [SwissalpS](https://github.com/SwissalpS/lite-plugins)).
 ### [Style and Colours](https://github.com/SwissalpS/lite/wiki/Customizing-Style-And-Colours)
+Additional colour themes can be found in the colours repositories ([official rxi](https://github.com/rxi/lite-colors)).
 ### [User Module](https://github.com/SwissalpS/lite/wiki/Customizing-With-User-Module)
+The editor can be customized by making [changes to the user module](https://github.com/rxi/lite/blob/master/data/user/init.lua).
+There is also customization per project possible, [a good example is described at the console plugin](https://github.com/rxi/console).
