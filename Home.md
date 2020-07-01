@@ -31,3 +31,4 @@ This will work:
 ```
 local test = rawget(_G, "TESTVAR") or "default"
 ```
+Avoid setting globals. If you must, then set them in src/main.c before `require("core")`
