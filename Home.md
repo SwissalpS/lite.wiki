@@ -14,6 +14,18 @@ cd lite
 ```
 Note that the project does not need to be rebuilt if you are only making changes to the Lua portion of the code.
 
+## Installing
+lite is designed to run from it's checked out repository. You can add a symlink to it in a path on search $PATH.
+Optionally you can also install a .desktop file to make lite available to gnome. There is a template lite.desktop on branches SwissalpS*.
+Also icon.ico is available.
+
+lite is not designed to be made available to multiple users of a system. In fact, you may even find it useful to have multiple variants for the same user.
+
+## Launching
+Without arguments, lite will open in the directory the executable resides. lite will always expect data-dir with lua files to be in same directory as the executable.
+Passing a directory-path as an argument will cause lite to open in that directory. If multiple directory paths are given, only the last one is used.
+Any valid file-paths passed as arguments to lite, will cause lite to open those files.
+
 ## Customization
 
 ### [Plugins](https://github.com/SwissalpS/lite/wiki/Customizing-With-Plugins)
@@ -22,7 +34,9 @@ Additional functionality can be added through plugins. You can write your own or
 Additional colour themes can be found in the colours repositories ([official rxi](https://github.com/rxi/lite-colors)).
 ### [User Module](https://github.com/SwissalpS/lite/wiki/Customizing-With-User-Module)
 The editor can be customized by making [changes to the user module](https://github.com/rxi/lite/blob/master/data/user/init.lua).
+### Project Module
 There is also customization per project possible, [a good example is described at the console plugin](https://github.com/rxi/console).
+
 
 - lite use strict globals management. To test if a global is set, without causing an error when it is not set, use rawget.
 This will throw an error if TESTVAR is not set.
