@@ -18,6 +18,6 @@ Additional colour themes can be found in the colours repositories ([official rxi
 The editor can be customized by making [changes to the user module](https://github.com/rxi/lite/blob/master/data/user/init.lua).
 There is also customization per project possible, [a good example is described at the console plugin](https://github.com/rxi/console).
 
-### Plugins
+### [Plugins](https://github.com/SwissalpS/lite/wiki/Customizing-With-Plugins)
 ### [Style and Colours](https://github.com/SwissalpS/lite/wiki/Customizing-Style-And-Colours)
 ### [User Module](https://github.com/SwissalpS/lite/wiki/Customizing-With-User-Module)
