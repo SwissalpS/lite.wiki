@@ -1,4 +1,4 @@
-**If you would like to add/change something to this wiki, please open an issue and start the title with 'wiki'**
+**If you would like to add/change something to this wiki and github.com does not permit you to, please open an issue and start the title with 'wiki'**
 
 lite is a lightweight text editor written mostly in Lua — it aims to provide something practical, pretty, small and fast, implemented as simply as possible; easy to modify and extend, or to use without doing either.
 
