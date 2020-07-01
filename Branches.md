@@ -2,7 +2,7 @@
 is kept up to date with rxi/lite branch master
 
 ## SwissalpS/lite branch SwissalpS
-is kept up to date with rxi/lite branch master but has a selection of plugins already installed.
+is kept up to date with rxi/lite branch master but has a selection of plugins already installed and has some changes made that may never be pulled into rxi/lite.
 
 ## SwissalpS/lite branch SwissalpSnet
 same as branch SwissalpS but with networking library and functions built in. This branch has additional dependencies.
