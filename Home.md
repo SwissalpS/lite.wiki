@@ -2,6 +2,8 @@
 
 lite is a lightweight text editor written mostly in Lua — it aims to provide something practical, pretty, small and fast, implemented as simply as possible; easy to modify and extend, or to use without doing either.
 
+[This post has a lot of information about philosophy of lite](https://rxi.github.io/lite_an_implementation_overview.html)
+
 ## Building
 ### Dependencies
 Install gcc/cmake or similar compiler.
