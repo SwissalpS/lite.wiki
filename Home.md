@@ -6,7 +6,10 @@ lite is a lightweight text editor written mostly in Lua — it aims to provide s
 
 ## Building
 [FreeBSD users take a look at DennisCGc's fork](https://github.com/DennisCGc/lite/tree/compileOnFreeBsd)
+
 [Apple users take a look at gingerbeardman's fork](https://github.com/gingerbeardman/lite/tree/macos-build)
+
+[Apple users may also be interested in andsve's fork](https://github.com/andsve/lite-macos)
 
 ### Dependencies
 Install gcc/cmake or similar compiler.
